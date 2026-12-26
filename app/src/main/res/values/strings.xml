@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smoother</string>
+    <string name="freeze_widget_desc">Freeze Folder widget to strictly freeze, unfreeze, open, or remove apps directly from the home screen.</string>
+</resources>
